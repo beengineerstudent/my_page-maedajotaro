@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(231, 11, 11);
+    padding: 10px;
+}
+
+h1{
+    font-size: 100px;
+    color: rgb(17, 140, 43);
+    text-align: center;
+}
+
+.morupeko{
+    width: 50%;
+    transition: 0.2s;
+}
+
+.morupeko:hover{
+    transform: scale(1.1);
+    box-shadow: 50px 60px 50px rgb(0,0,0);
+}
